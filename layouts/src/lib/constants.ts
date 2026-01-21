@@ -1,0 +1,38 @@
+export const BUTTONS = [
+    "3-Column Feed",
+    "Sidebar + Content",
+    "Filter + Grid",
+    "Map + List Split",
+    "Dashboard KPI",
+    "CRM Record Detail",
+    "Data Table",
+    "Kanban Board",
+    "Chat/Messenger",
+    "Profile + Feed",
+    "Search Results",
+    "Video Player",
+    "E-commerce PDP",
+    "Live Score",
+    "Settings Page",
+    "Calendar",
+    "Form Builder"
+]
+export const SOURCES = [
+    "Twitter/X",
+    "Gmail/Drive",
+    "Booking/Airbnb",
+    "Airbnb/Zillow",
+    "Palantir/Tableau",
+    "Salesforce",
+    "Zoho/Airtable",
+    "Trello/Jira",
+    "Slack/WhatsApp",
+    "LinkedIn/Facebook",
+    "Google",
+    "YouTube",
+    "Amazon",
+    "Cricinfo/ESPN",
+    "Zoho/Notion",
+    "Google Calendar",
+    "Qualtrics/Typeform"
+]
